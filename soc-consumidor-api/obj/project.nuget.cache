@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "0bd6ustuZcA=",
+  "success": true,
+  "projectFilePath": "/Users/paulchuquitarco/GestorColasMicroservicios/soc-consumidor-api/soc-consumidor-api.csproj",
+  "expectedPackageFiles": [
+    "/Users/paulchuquitarco/.nuget/packages/microsoft.data.sqlite/10.0.8/microsoft.data.sqlite.10.0.8.nupkg.sha512",
+    "/Users/paulchuquitarco/.nuget/packages/microsoft.data.sqlite.core/10.0.8/microsoft.data.sqlite.core.10.0.8.nupkg.sha512",
+    "/Users/paulchuquitarco/.nuget/packages/rabbitmq.client/6.8.1/rabbitmq.client.6.8.1.nupkg.sha512",
+    "/Users/paulchuquitarco/.nuget/packages/sqlitepclraw.bundle_e_sqlite3/2.1.11/sqlitepclraw.bundle_e_sqlite3.2.1.11.nupkg.sha512",
+    "/Users/paulchuquitarco/.nuget/packages/sqlitepclraw.core/2.1.11/sqlitepclraw.core.2.1.11.nupkg.sha512",
+    "/Users/paulchuquitarco/.nuget/packages/sqlitepclraw.lib.e_sqlite3/2.1.11/sqlitepclraw.lib.e_sqlite3.2.1.11.nupkg.sha512",
+    "/Users/paulchuquitarco/.nuget/packages/sqlitepclraw.provider.e_sqlite3/2.1.11/sqlitepclraw.provider.e_sqlite3.2.1.11.nupkg.sha512"
+  ],
+  "logs": []
+}

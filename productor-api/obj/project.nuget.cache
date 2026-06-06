@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "g4oI1VsSCi0=",
+  "success": true,
+  "projectFilePath": "/Users/paulchuquitarco/GestorColasMicroservicios/productor-api/productor-api.csproj",
+  "expectedPackageFiles": [
+    "/Users/paulchuquitarco/.nuget/packages/rabbitmq.client/6.8.1/rabbitmq.client.6.8.1.nupkg.sha512"
+  ],
+  "logs": []
+}

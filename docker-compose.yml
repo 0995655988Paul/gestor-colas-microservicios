@@ -1,0 +1,35 @@
+services:
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: rabbitmq_microservicios
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+
+  productor-api:
+    build: ./productor-api
+    container_name: productor_api
+    ports:
+      - "8000:8080"
+    environment:
+      - RABBITMQ_HOST=rabbitmq
+      - RABBITMQ_USER=guest
+      - RABBITMQ_PASS=guest
+      - RABBITMQ_QUEUE=alertas_seguridad
+    depends_on:
+      - rabbitmq
+
+  soc-consumidor-api:
+    build: ./soc-consumidor-api
+    container_name: soc_consumidor_api
+    ports:
+      - "8001:8080"
+    environment:
+      - RABBITMQ_HOST=rabbitmq
+      - RABBITMQ_USER=guest
+      - RABBITMQ_PASS=guest
+      - RABBITMQ_QUEUE=alertas_seguridad
+    volumes:
+      - ./soc-consumidor-api/data:/app/data
+    depends_on:
+      - rabbitmq
